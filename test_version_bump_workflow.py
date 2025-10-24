@@ -239,6 +239,6 @@ def main():
     return all_passed
 
 
-if __name__ == "__main__":
+if __name__ == "__Main__":
     success = main()
     sys.exit(0 if success else 1)
